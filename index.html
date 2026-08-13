@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="响应式 CSS Grid + 原生 JavaScript Masonry 瀑布流布局示例">
+  <title>响应式 Masonry 瀑布流布局</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main class="blog-section">
+    <div class="blog-grid" data-masonry>
+      <article class="blog-card" data-masonry-item>
+        <a class="blog-card__media" href="#" aria-label="查看：设计灵感与工作空间">
+          <img src="images/blog-01.svg" alt="工作空间占位图">
+        </a>
+        <div class="blog-card__body">
+          <h2 class="blog-card__title"><a href="#">设计灵感与工作空间</a></h2>
+          <p class="blog-card__excerpt">从简洁、明亮的工作环境中寻找灵感，让内容、视觉与使用体验保持一致。</p>
+          <div class="blog-card__meta">
+            <span class="meta-item meta-item--date">2026-08-13</span>
+            <span class="meta-item meta-item--category">设计</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="blog-card" data-masonry-item>
+        <a class="blog-card__media" href="#" aria-label="查看：让内容展示更有节奏">
+          <img src="images/blog-02.svg" alt="剧场占位图">
+        </a>
+        <div class="blog-card__body">
+          <h2 class="blog-card__title"><a href="#">让内容展示更有节奏</a></h2>
+          <p class="blog-card__excerpt">不同长度的标题与摘要会产生自然的高度差，这也是瀑布流布局最有辨识度的地方。通过稳定的网格逻辑，让内容在视觉上更紧凑。</p>
+          <div class="blog-card__meta">
+            <span class="meta-item meta-item--date">2026-08-13</span>
+            <span class="meta-item meta-item--category">品牌</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="blog-card" data-masonry-item>
+        <a class="blog-card__media" href="#" aria-label="查看：餐饮品牌视觉设计">
+          <img src="images/blog-03.svg" alt="餐厅占位图">
+        </a>
+        <div class="blog-card__body">
+          <h2 class="blog-card__title"><a href="#">餐饮品牌视觉设计</a></h2>
+          <p class="blog-card__excerpt">通过统一的图片比例、文字层级和留白建立清晰、稳定的卡片视觉系统。</p>
+          <div class="blog-card__meta">
+            <span class="meta-item meta-item--date">2026-08-13</span>
+            <span class="meta-item meta-item--category">开发</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="blog-card" data-masonry-item>
+        <a class="blog-card__media" href="#" aria-label="查看：记录团队中的真实瞬间">
+          <img src="images/blog-04.svg" alt="人物交流占位图">
+        </a>
+        <div class="blog-card__body">
+          <h2 class="blog-card__title"><a href="#">记录团队中的真实瞬间</a></h2>
+          <p class="blog-card__excerpt">内容卡片不必保持完全相同的高度，让不同信息量自然形成有变化的页面节奏。</p>
+          <div class="blog-card__meta">
+            <span class="meta-item meta-item--date">2026-08-13</span>
+            <span class="meta-item meta-item--category">摄影</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="blog-card" data-masonry-item>
+        <a class="blog-card__media" href="#" aria-label="查看：创作过程中的细节">
+          <img src="images/blog-05.svg" alt="创作者占位图">
+        </a>
+        <div class="blog-card__body">
+          <h2 class="blog-card__title"><a href="#">创作过程中的细节</a></h2>
+          <p class="blog-card__excerpt">简洁的结构更适合后续复用，也便于迁移到 WordPress 文章循环、作品集或案例列表中。</p>
+          <div class="blog-card__meta">
+            <span class="meta-item meta-item--date">2026-08-13</span>
+            <span class="meta-item meta-item--category">摄影</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="blog-card" data-masonry-item>
+        <a class="blog-card__media" href="#" aria-label="查看：现代网页设计趋势">
+          <img src="images/blog-06.svg" alt="桌面设备占位图">
+        </a>
+        <div class="blog-card__body">
+          <h2 class="blog-card__title"><a href="#">现代网页设计趋势</a></h2>
+          <p class="blog-card__excerpt">以 CSS Grid 作为布局基础，再用少量原生 JavaScript 计算卡片跨度，实现真正紧凑的 Masonry 排列。</p>
+          <div class="blog-card__meta">
+            <span class="meta-item meta-item--date">2026-08-13</span>
+            <span class="meta-item meta-item--category">前端</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="blog-card" data-masonry-item>
+        <a class="blog-card__media" href="#" aria-label="查看：内容设计中的层级关系">
+          <img src="images/blog-07.svg" alt="内容层级占位图">
+        </a>
+        <div class="blog-card__body">
+          <h2 class="blog-card__title"><a href="#">内容设计中的层级关系与长短内容混排</a></h2>
+          <p class="blog-card__excerpt">好的卡片布局会优先保证阅读顺序、可维护性以及不同屏幕尺寸下的一致体验。即使标题和摘要长度变化，也不需要修改布局脚本。</p>
+          <div class="blog-card__meta">
+            <span class="meta-item meta-item--date">2026-08-13</span>
+            <span class="meta-item meta-item--category">内容</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="blog-card" data-masonry-item>
+        <a class="blog-card__media" href="#" aria-label="查看：移动端单列阅读体验">
+          <img src="images/blog-08.svg" alt="移动端占位图">
+        </a>
+        <div class="blog-card__body">
+          <h2 class="blog-card__title"><a href="#">移动端单列阅读体验</a></h2>
+          <p class="blog-card__excerpt">当屏幕变窄时，CSS 自动切换为单列并关闭 Masonry 计算，阅读路径更自然。</p>
+          <div class="blog-card__meta">
+            <span class="meta-item meta-item--date">2026-08-13</span>
+            <span class="meta-item meta-item--category">响应式</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="blog-card" data-masonry-item>
+        <a class="blog-card__media" href="#" aria-label="查看：为 WordPress 预留扩展空间">
+          <img src="images/blog-09.svg" alt="WordPress 扩展占位图">
+        </a>
+        <div class="blog-card__body">
+          <h2 class="blog-card__title"><a href="#">为 WordPress 预留扩展空间</a></h2>
+          <p class="blog-card__excerpt">布局脚本只识别容器和卡片，不参与文章查询、分页或 AJAX。未来由 WordPress 输出相同结构即可直接复用。</p>
+          <div class="blog-card__meta">
+            <span class="meta-item meta-item--date">2026-08-13</span>
+            <span class="meta-item meta-item--category">WordPress</span>
+          </div>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <script src="js/masonry.js"></script>
+</body>
+</html>
